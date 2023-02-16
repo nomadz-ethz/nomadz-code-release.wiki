@@ -7,4 +7,4 @@
 * [Perception](Perception)
 * [Motion Control](Motion-Control)
 * [Behavior](Behavior)
-* [Callibration](callibration)
+* [Calibration](callibration)
